@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "986870450669",
+    "project_id": "elqadya-mmkn",
+    "storage_bucket": "elqadya-mmkn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986870450669:android:98e579cbe316ef2cf9ffe4",
+        "android_client_info": {
+          "package_name": "com.example.fooodak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ2y3rYDv-j-4U9b9nEA0EBw6loxGA4nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
